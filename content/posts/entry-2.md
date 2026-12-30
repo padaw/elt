@@ -18,7 +18,7 @@ I chose the listening section of Occupational English Test (OET) for evaluation.
 
 # **Validity** 
 
-OET Listening sub-test demonstrates strong content validity as the questions and listening materials are based on authentic healthcare interactions that align perfectly with the healthcare focus of the exam, but it might be lacking in construct validity, especially in Part A _(fig. 1)_ where scoring depends heavily on the spelling of highly context-specific words, which candidates might understand auditorily but struggle to spell correctly under time pressure. Although OET states that minor spelling errors that don’t affect meaning _may_ be accepted, but they still require correct spelling of more well-known medical terms. 
+OET Listening sub-test demonstrates strong content validity as the questions and listening materials are based on authentic healthcare interactions that align perfectly with the healthcare focus of the exam, but it might be lacking in construct validity, especially in Part A _(fig. 1)_ where scoring depends heavily on the spelling of highly context-specific words, which candidates might understand auditorily but struggle to spell correctly under time pressure. Although OET states that minor spelling errors that don’t affect meaning _may_ be accepted, they still require correct spelling of more well-known medical terms. 
 
 
 ![figure 1](/images/oet.png)
