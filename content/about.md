@@ -1,3 +1,3 @@
 # About
 
-Write a few lines about yourself here.
+I'm doing my best.
