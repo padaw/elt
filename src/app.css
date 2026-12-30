@@ -10,7 +10,7 @@ body {
   margin: 0; background: var(--paper); color: var(--ink);
   font: 1.125rem/1.7 Literata, Georgia, serif;
 }
-.page { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+.page { max-width: 48rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
 header { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 4rem; }
 header a { color: var(--quiet); text-decoration: none; }
 header a[aria-current] { color: var(--ink); }
@@ -20,7 +20,7 @@ h1 { font-size: 2.25rem; margin: 0 0 0.5rem; }
 h2 { font-size: 1.5rem; margin: 2.5rem 0 0.5rem; }
 h3 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
 time { color: var(--quiet); font-size: 0.95rem; }
-article .body { margin-top: 2.5rem; overflow-wrap: break-word; }
+article .body { margin-top: 2.5rem; overflow-wrap: break-word; text-align: justify; }
 img { max-width: 100%; height: auto; }
 blockquote { margin: 1.5rem 0; padding-left: 1.25rem; border-left: 2px solid var(--rule); color: var(--quiet); }
 pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--rule); font-size: 0.85rem; line-height: 1.5; }
