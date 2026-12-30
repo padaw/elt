@@ -26,7 +26,7 @@ export function getPosts() {
     .filter(([path]) => path.startsWith('/content/posts/'))
     .map(([path, raw]) => parse(path, raw))
     .filter((post) => !post.draft)
-    .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+    .sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true }));
 }
 
 export const getAbout = () => parse('/content/about.md', files['/content/about.md'] ?? '# About');
