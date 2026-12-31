@@ -11,7 +11,11 @@ body {
   font: 1.125rem/1.7 Literata, Georgia, serif;
 }
 .page { max-width: 48rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
-header { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 4rem; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 4rem; }
+header .title { display: flex; flex-direction: column; justify-content: center; align-items: center; }
+header .title div { text-align: center; }
+header .title small { color: var(--quiet) }
+header .nav { display: flex; gap: .5em }
 header a { color: var(--quiet); text-decoration: none; }
 header a[aria-current] { color: var(--ink); }
 a { color: var(--link); text-underline-offset: 0.18em; }

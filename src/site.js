@@ -1,1 +1,1 @@
-export const site = { name: 'Atik', lang: 'en' };
+export const site = { name: 'Assessment in ELT', lang: 'en' };

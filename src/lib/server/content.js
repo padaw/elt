@@ -30,3 +30,4 @@ export function getPosts() {
 }
 
 export const getAbout = () => parse('/content/about.md', files['/content/about.md'] ?? '# About');
+export const getAI = () => parse('/content/ai-usage.md', files['/content/ai-usage.md'] ?? '# AI Usage');
