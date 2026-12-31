@@ -10,7 +10,7 @@
   <header>
     <a href="{base}/" aria-current={page.route.id === '/' ? 'page' : undefined}>Home</a>
     <div class="title">
-       <div>Portfolio Entries on Assessment in ELT</div>
+       <div><b>Portfolio Entries on Assessment in ELT</b></div>
        <div><small>by Enes Atik<small></div>
     </div>
     <div class="nav">

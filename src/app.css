@@ -13,7 +13,7 @@ body {
 .page { max-width: 48rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
 header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 4rem; }
 header .title { display: flex; flex-direction: column; justify-content: center; align-items: center; }
-header .title div { text-align: center; }
+header .title div { text-align: center; line-height: 1em; }
 header .title small { color: var(--quiet) }
 header .nav { display: flex; gap: .5em }
 header a { color: var(--quiet); text-decoration: none; }
